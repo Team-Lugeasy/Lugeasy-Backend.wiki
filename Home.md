@@ -1,6 +1,16 @@
 Welcome to the Lugeasy-Backend wiki!
 
+## brach convention
+소문자로 작성
+
+_로 문자 구분
+
+### example
+fix_login_logic
+
 ## commit message convention
+커밋 메세지는 소문자로 작성
+
 [feat] - 새로운 기능 추가
 
 [fix] - 기능 변경
@@ -14,8 +24,6 @@ Welcome to the Lugeasy-Backend wiki!
 [remove] - 기능 삭제
 
 [chore] - 문서작성 및 잡다한 commit
-
-### 커밋 메세지는 소문자로 작성
 
 ### example
 [feat] apply login logic
