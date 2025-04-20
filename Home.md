@@ -15,7 +15,7 @@ Welcome to the Lugeasy-Backend wiki!
 
 [chore] - 문서작성 및 잡다한 commit
 
-- 커밋 메세지는 소문자로 작성
+### 커밋 메세지는 소문자로 작성
 
 ### example
 [feat] apply login logic
